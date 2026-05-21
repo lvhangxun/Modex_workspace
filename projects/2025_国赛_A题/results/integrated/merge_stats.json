@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "merged_at": "2026-05-20 22:57:25",
+    "problems": {},
+    "statistics": {
+      "total_figures": 2,
+      "total_tables": 1,
+      "total_reports": 0,
+      "completed_problems": 2,
+      "total_problems": 4
+    }
+  },
+  "results": {
+    "problem_01": {
+      "name": "问题1",
+      "figures_merged": 1,
+      "tables_merged": 1,
+      "report_exists": false,
+      "status": "completed"
+    },
+    "problem_02": {
+      "name": "问题2",
+      "figures_merged": 1,
+      "tables_merged": 0,
+      "report_exists": false,
+      "status": "completed"
+    },
+    "problem_03": {
+      "name": "问题3",
+      "figures_merged": 0,
+      "tables_merged": 0,
+      "report_exists": false,
+      "status": "empty"
+    },
+    "problem_04": {
+      "name": "问题4",
+      "figures_merged": 0,
+      "tables_merged": 0,
+      "report_exists": false,
+      "status": "empty"
+    }
+  }
+}

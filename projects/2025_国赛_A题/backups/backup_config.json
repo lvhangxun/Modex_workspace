@@ -1,0 +1,30 @@
+{
+  "auto_backup_enabled": true,
+  "backup_interval": 1800,
+  "max_backups": 10,
+  "compression": "zip",
+  "include_patterns": [
+    "*.py",
+    "*.md",
+    "*.yaml",
+    "*.json",
+    "*.xlsx",
+    "*.csv",
+    "*.txt",
+    "*.png",
+    "*.jpg",
+    "*.pdf"
+  ],
+  "exclude_patterns": [
+    "*.pyc",
+    "__pycache__",
+    ".git",
+    ".idea",
+    "*.tmp",
+    "*.bak",
+    "backups/*",
+    "results/*"
+  ],
+  "backup_on_change": false,
+  "last_backup": "2026-05-21T12:20:16.064361"
+}

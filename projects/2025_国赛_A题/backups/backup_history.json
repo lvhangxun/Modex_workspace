@@ -1,0 +1,28 @@
+[
+  {
+    "filename": "2025_国赛_A题_manual_20260521_121957.zip",
+    "path": "D:\\Ap\\Modex_on\\projects\\2025_国赛_A题\\backups\\2025_国赛_A题_manual_20260521_121957.zip",
+    "type": "manual",
+    "description": "测试备份",
+    "timestamp": "2026-05-21T12:19:57.054573",
+    "project_hash": "20cf2ec45d3bdac615b023552d104759",
+    "backup_hash": "026450ddf14547ac964939583c1e50a7",
+    "size": 160675,
+    "size_human": "156.91 KB",
+    "file_count": 32,
+    "compression": "zip"
+  },
+  {
+    "filename": "2025_国赛_A题_auto_20260521_122016.zip",
+    "path": "D:\\Ap\\Modex_on\\projects\\2025_国赛_A题\\backups\\2025_国赛_A题_auto_20260521_122016.zip",
+    "type": "auto",
+    "description": "自动备份测试",
+    "timestamp": "2026-05-21T12:20:16.064361",
+    "project_hash": "20cf2ec45d3bdac615b023552d104759",
+    "backup_hash": "026450ddf14547ac964939583c1e50a7",
+    "size": 160675,
+    "size_human": "156.91 KB",
+    "file_count": 32,
+    "compression": "zip"
+  }
+]

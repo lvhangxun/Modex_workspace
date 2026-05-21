@@ -1,0 +1,88 @@
+# 项目配置文件模板
+project:
+  name: "YYYY_竞赛类型_X题"
+  competition: "竞赛类型"  # 国赛、美赛、数维杯等
+  year: YYYY
+  problem_letter: "X"  # A、B、C、D等
+  created_date: "YYYY-MM-DD"
+  created_by: "用户名"
+  status: "active"  # active, completed, archived
+
+# 问题配置
+problems:
+  - id: "problem_01"
+    name: "问题一"
+    description: "问题描述..."
+    status: "pending"  # pending, in_progress, completed
+    workspace: "workspaces/workspace_problem_01"
+    data_files: ["data/附件1.xlsx"]
+    code_file: "code/problem_01.py"
+    result_dir: "results/problem_01"
+  - id: "problem_02"
+    name: "问题二"
+    description: "问题描述..."
+    status: "pending"
+    workspace: "workspaces/workspace_problem_02"
+    data_files: ["data/附件2.xlsx"]
+    code_file: "code/problem_02.py"
+    result_dir: "results/problem_02"
+  - id: "problem_03"
+    name: "问题三"
+    description: "问题描述..."
+    status: "pending"
+    workspace: "workspaces/workspace_problem_03"
+    data_files: ["data/附件3.xlsx"]
+    code_file: "code/problem_03.py"
+    result_dir: "results/problem_03"
+  - id: "problem_04"
+    name: "问题四"
+    description: "问题描述..."
+    status: "pending"
+    workspace: "workspaces/workspace_problem_04"
+    data_files: ["data/附件4.xlsx"]
+    code_file: "code/problem_04.py"
+    result_dir: "results/problem_04"
+
+# 工作空间设置
+workspace_settings:
+  collaboration_mode: "by_problem"  # by_problem 或 by_phase
+  shared_resources: true
+  auto_merge: true
+  isolation_level: "full"  # full, medium, light
+
+# 技术栈配置
+tech_stack:
+  primary_language: "python"
+  secondary_languages: ["matlab"]
+  python_version: "3.8+"
+  required_packages:
+    - numpy
+    - scipy
+    - pandas
+    - matplotlib
+    - openpyxl
+
+# 路径配置
+paths:
+  code: "code"
+  data: "data"
+  docs: "docs"
+  results: "results"
+  workspaces: "workspaces"
+  figures: "figures"
+  papers: "papers"
+
+# 协作设置
+collaboration:
+  enable_progress_tracking: true
+  enable_auto_sync: false
+  merge_interval: 3600  # 秒
+  conflict_resolution: "manual"  # manual, auto_latest, auto_ask
+
+# 输出设置
+output:
+  figure_format: "png"
+  figure_dpi: 300
+  table_format: "csv"
+  report_format: "markdown"
+  encoding: "utf-8"
