@@ -1,0 +1,2 @@
+# Modex_workspace
+一个用于claude多窗口并进的数学建模工作区
