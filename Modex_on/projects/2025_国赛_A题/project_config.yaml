@@ -1,0 +1,64 @@
+problems:
+- code_file: code/problem_01.py
+  data_files:
+  - "data/\u9644\u4EF61.xlsx"
+  description: ''
+  id: problem_01
+  name: "\u95EE\u98981"
+  result_dir: results/problem_01
+  status: completed
+  workspace: workspaces/workspace_problem_01
+- code_file: code/problem_02.py
+  data_files:
+  - "data/\u9644\u4EF62.xlsx"
+  description: ''
+  id: problem_02
+  name: "\u95EE\u98982"
+  result_dir: results/problem_02
+  status: completed
+  workspace: workspaces/workspace_problem_02
+- code_file: code/problem_03.py
+  data_files:
+  - "data/\u9644\u4EF63.xlsx"
+  description: ''
+  id: problem_03
+  last_updated: '2026-05-21 12:08:53'
+  name: "\u95EE\u98983"
+  progress: 0
+  result_dir: results/problem_03
+  status: completed
+  workspace: workspaces/workspace_problem_03
+- code_file: code/problem_04.py
+  data_files:
+  - "data/\u9644\u4EF64.xlsx"
+  description: ''
+  id: problem_04
+  last_updated: '2026-05-21 12:08:53'
+  name: "\u95EE\u98984"
+  progress: 0
+  result_dir: results/problem_04
+  status: completed
+  workspace: workspaces/workspace_problem_04
+project:
+  competition: "\u56FD\u8D5B"
+  created_date: '2026-05-20'
+  name: "2025_\u56FD\u8D5B_A\u9898"
+  problem_letter: A
+  status: active
+  year: 2025
+tech_stack:
+  primary_language: python
+  python_version: 3.8+
+  required_packages:
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - openpyxl
+  secondary_languages:
+  - matlab
+workspace_settings:
+  auto_merge: true
+  collaboration_mode: by_problem
+  isolation_level: full
+  shared_resources: true
